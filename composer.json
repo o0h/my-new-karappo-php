@@ -1,0 +1,12 @@
+{
+    "name": "o0h/my-new-karappo",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "o0h",
+            "email": "dev@o0h.in"
+        }
+    ],
+    "require": {}
+}
