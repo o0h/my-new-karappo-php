@@ -1,2 +1,3 @@
-v1.0.0 Initialize project
+v1.0.2 Sort VERSIONS desc
 v1.0.1 Add VERSIONS.txt
+v1.0.0 Initialize project
